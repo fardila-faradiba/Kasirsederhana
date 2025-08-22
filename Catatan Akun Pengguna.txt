@@ -1,0 +1,8 @@
+Catatan Akun Pengguna:
+1.Admin
+Username:088227629197
+Password:123456
+
+2.Kasir:
+Username:0827526267
+Password:123456
